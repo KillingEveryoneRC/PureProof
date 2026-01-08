@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+    --color-main: #121212;
+    --color-second: #202020;
+    --color-third: #353535;
+    --color-fifth: #bcbcbc;
+    --color-clime: #8cff4c;
+}
+
+.icon_home {
+    font-size: 40px !important;
+}
+
+.icon_dead {
+    font-size: 60px !important;
+}
+
+.plus_icon {
+    font-size: 100px !important;
+    font-weight: 400 !important;
+}
